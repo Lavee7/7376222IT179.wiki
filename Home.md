@@ -1,5 +1,7 @@
 Welcome to my first repository 7376222IT179!
-This repository will exhibit the process of installing and exploring MEAN stacks nodejs and my first nodejs code.
+This repository will exhibit the process of installing and creating first code in various MEAN stacks (Nodejs, Expressjs, Angularjs, MongoDB).
+#** 1.Node js:**
+
 ![image](https://github.com/Lavee7/7376222IT179/assets/123220150/06f02226-d7b8-4631-b776-b7c9d7eaa9e9)
 
 ![image](https://github.com/Lavee7/7376222IT179/assets/123220150/adfe137e-fdf7-40fd-8260-ae3f596d01dc)
