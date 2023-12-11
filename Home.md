@@ -2,11 +2,13 @@ Welcome to my first repository 7376222IT179!
 
 This repository will exhibit the process of installing and creating first code in various MEAN stacks (Nodejs, Expressjs, Angularjs, MongoDB).
 
-# **Node js:**
+![image](https://github.com/Lavee7/7376222IT179/assets/123220150/8856cb18-08bb-49d0-b4fb-5eb41027c84a)
+
+
+# **Node(.js):** - the premier JavaScript web server.
 
 i.Installing Nodejs from the web browser and setting up.
 
-![image](https://github.com/Lavee7/7376222IT179/assets/123220150/b45f7b55-031d-44be-b470-ae71b398d5d7)
 ![image](https://github.com/Lavee7/7376222IT179/assets/123220150/41eebb50-f767-42a0-9060-dc77b695dd90)
 
 ii.Open the command prompt and use commands **'node -v'** to know the version of nodejs installed and **'npm -v'** - to check the version of npm (dependencies for nodejs projects) installed.
@@ -25,14 +27,14 @@ v. To get the output, copy the url where the server is running and paste it in t
 
  **Hence, Successfully created my first nodejs project!!.**
 
-# **Angularjs**
-create an another dir named as 2_angularjs
+# **Angular(.js)**
 
-i. Installing angular from the cmd by using 'npm install -g @angular/cli'
+
+i. Create a directory named 2_angularjs and navigate to that in vscode terminal. Install angular by using 'npm install -g @angular/cli' command.
 
 ![ang 1](https://github.com/Lavee7/7376222IT179/assets/123220150/91f7d663-02e8-4b83-9d83-6881fab627e0)
 
-ii. Use 'ng version' to check the version of angular installed.
+ii. After installation, Use 'ng version' command to check the version of angular installed.
 
 ![ang2](https://github.com/Lavee7/7376222IT179/assets/123220150/c19a4c33-ebb1-44e3-97c4-3079f3390b01)
 
@@ -129,7 +131,30 @@ Connected to the database!' .
 ## **POSTMAN**
 
 i. Download postman from the url 'https://www.postman.com/downloads/' and install it.
-ii. Afyer
+
+Now we are going to get the database that alreadt exists in MongoDB.
+
+ii. After successfull installation, open postman and navigate to 'my workspace', click the '+' icon in the top and in the GET action type the url 'localhost:8080' and hit Send. it will respond in the way below:
+
+![pos1](https://github.com/Lavee7/7376222IT179/assets/123220150/c0c218af-f573-4da6-aec7-2dbba080591b)
+
+iii.Now, we will add/post a new data to the database. change action from get to 'POST'. Below post, select 'raw' and select 'JSON'. Add the following json code. 
+
+![image](https://github.com/Lavee7/7376222IT179/assets/123220150/1804abb4-152f-453c-bbae-70d482bb9e72)
+
+iv. Hit the send icon to get the response as follows:
+
+![pos2](https://github.com/Lavee7/7376222IT179/assets/123220150/db8266f9-dc2d-4c0a-a926-b0e0a5f593b8)
+
+Then, got to MongoDB Compass, refresh the database to have the data in the window.
+
+![pos3](https://github.com/Lavee7/7376222IT179/assets/123220150/be97bd7d-17d3-476a-9cb5-aec7585c00b4)
+
+So, this is how i have started my MEAN stack journey.
+
+
+
+
 
 
 
